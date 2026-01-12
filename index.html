@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confession Letter</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5dc; /* Light beige background */
+            font-family: 'Dancing Script', cursive;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-image: 
+                radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(139, 69, 19, 0.05) 0%, transparent 50%);
+            background-size: 100px 100px, 150px 150px, 200px 200px;
+            background-position: 0 0, 50px 50px, 100px 100px;
+        }
+
+        .letter-container {
+            max-width: 600px;
+            width: 90%;
+            background-color: #fffaf0; /* Old paper color */
+            border: 10px solid #d2b48c; /* Tan border */
+            border-radius: 15px;
+            box-shadow: 
+                0 0 20px rgba(0, 0, 0, 0.2),
+                inset 0 0 20px rgba(139, 69, 19, 0.1);
+            padding: 30px;
+            position: relative;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        .letter-container::before {
+            content: '';
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            right: -10px;
+            bottom: -10px;
+            background: linear-gradient(45deg, #f4a460, #daa520, #f4a460);
+            border-radius: 20px;
+            z-index: -1;
+            opacity: 0.7;
+        }
+
+        .letter {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #333;
+            text-align: justify;
+            margin: 0;
+        }
+
+        .letter p {
+            margin-bottom: 20px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Cute border elements */
+        .letter-container::after {
+            content: '💌';
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 30px;
+            color: #daa520;
+        }
+    </style>
+</head>
+<body>
+    <div class="letter-container">
+        <div class="letter">
+            <p>Hi,</p>
+            <p>This is the first time I’ve ever had the courage to confess like this, so I really hope you take a moment to read my letter.</p>
+            <p>Honestly, I don’t think words will ever be enough to fully express what I feel, but I want you to know this—I've liked you for a very long time. Almost a decade. Yes, almost a decade. And I think that’s reason enough for me to finally be honest, you might be wondering why it took me this long, or how someone could feel the same way for so many years. To be honest, even I still wonder about that sometimes… and I just end up laughing to myself.</p>
+            <p>We became classmates back in Grade 3. We started as friends—teasing each other, running around, chasing one another after school. Looking back, those moments feel so simple yet so meaningful. I’m really grateful that I got to know you and became your classmate, because if I hadn’t, maybe I wouldn’t have known someone like you at all. Little by little, we grew closer, and without me even realizing it, my feelings slowly changed. What I thought was just a happy crush turned into something deeper. As time passed, my feelings didn’t fade—they grew. And I never expected them to last this long.</p>
+            <p>You know that feeling when no matter how many people come into your life, there’s still that one person your heart quietly goes back to? That’s how it’s always been for me. Through different phases of my life, through different people, somehow, it was always you.</p>
+            <p>I want to be clear about something—I’m not telling you all of this to pressure you or to make you feel obligated to feel the same way. That’s never been my intention. I believe that emotions are deeply personal and not something we can force or control. It’s completely okay if you don’t share the same feelings I have. My only reason for writing this is to be honest, because I value you and the connection we have.</p>
+            <p>I never regretted loving you for this long. Not even once. You are a good son, a caring and loving brother, respectful to the people around you, someone with dreams and purpose, and most of all, a man of God. You embody the qualities I’ve always admired and hoped for in a man. And maybe that’s why my feelings stayed—because you were never just someone I liked, you were someone I truly respected.</p>
+            <p>Regardless of how you may feel after reading this, I want you to know how thankful I am for the moments we shared, even the ones that seemed ordinary at the time. For the conversations, the laughter, and even the silence—you brought joy into my life in ways you probably never realized. And I will always be grateful for that.</p>
+            <p>Reaching this point where I finally chose to confess, I’m not asking for anything in return. I don’t expect you to immediately reciprocate my feelings or to force yourself to feel something you don’t. I just wanted to be true—to myself and to you. Whether these feelings remain quietly here or end with this letter, I will accept everything with an open heart.</p>
+            <p>Thank you for simply being you. Thank you for the small moments and memories that you may not have intentionally left behind, but that stayed with me and became a part of who I am. If the day ever comes when things change, all I wish for is that there will always be respect, understanding, and comfort between us.</p>
+            <p>And if you never figure out that this letter came from me, that’s okay too. It’s enough for me to know that at least once in my life, I loved someone fully, sincerely, and without any regrets.</p>
+        </div>
+    </div>
+
+    <script>
+        // Simple JavaScript for a cute effect: Make the letter slightly wiggle on hover
+        const letterContainer = document.querySelector('.letter-container');
+        letterContainer.addEventListener('mouseenter', () => {
+            letterContainer.style.transform = 'rotate(1deg)';
+            letterContainer.style.transition = 'transform 0.3s ease';
+        });
+        letterContainer.addEventListener('mouseleave', () => {
+            letterContainer.style.transform = 'rotate(0deg)';
+        });
+    </script>
+</body>
+</html>
